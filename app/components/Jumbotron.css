@@ -1,0 +1,156 @@
+.jumbotron {
+  background: linear-gradient(135deg, #eff6ff 0%, #ffffff 100%);
+  border-bottom: 1px solid #e5e7eb;
+  padding: 72px 0 60px;
+}
+
+.jumbotron-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: 40px;
+}
+
+.jumbotron-badge {
+  display: inline-block;
+  background-color: #dbeafe;
+  color: #1e40af;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 999px;
+  margin-bottom: 16px;
+}
+
+.jumbotron-title {
+  font-size: 2.3rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #0f172a;
+  margin: 0 0 16px;
+}
+
+.jumbotron-highlight {
+  color: #1d4ed8;
+}
+
+.jumbotron-desc {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: #4b5563;
+  margin: 0 0 28px;
+}
+
+.jumbotron-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-lapor {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-lapor:hover {
+  background-color: #1e40af;
+}
+
+.btn-lacak {
+  background-color: #ffffff;
+  color: #1d4ed8;
+  border: 1.5px solid #1d4ed8;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.btn-lacak:hover {
+  background-color: #eff6ff;
+}
+
+.jumbotron-media {
+  position: relative;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  background-color: #f1f5f9;
+  box-shadow: 0 12px 28px -6px rgba(15, 23, 42, 0.08);
+}
+
+.jumbotron-image-wrapper {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+}
+
+.jumbotron-image {
+  object-fit: cover;
+  transition: opacity 0.4s ease;
+}
+
+.jumbotron-caption {
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border-top: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.caption-text {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.slider-dots {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.slider-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 999px;
+  border: none;
+  background-color: #cbd5e1;
+  cursor: pointer;
+  padding: 0;
+  transition: all 0.2s ease;
+}
+
+.slider-dot.active {
+  width: 22px;
+  background-color: #1d4ed8;
+}
+
+/* Responsif Tablet & HP */
+@media (max-width: 768px) {
+  .jumbotron {
+    padding: 44px 0;
+  }
+
+  .jumbotron-container {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .jumbotron-title {
+    font-size: 1.75rem;
+  }
+}

@@ -1,26 +1,64 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-page: #ffffff;
+  --text-page: #111827;
+  --container-padding: 20px;
+  --base-font-size: 16px;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+html,
+body {
+  background-color: var(--bg-page);
+  color: var(--text-page);
+  font-family: var(--font-poppins), "Poppins", sans-serif;
+  font-size: var(--base-font-size);
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
 }
 
-@media (prefers-color-scheme: dark) {
+/* ================================
+   MEDIA QUERY PERANGKAT
+   ================================ */
+
+/* 1. Handphone / Mobile (maksimal 767px) */
+@media (max-width: 767px) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --container-padding: 16px;
+    --base-font-size: 15px;
+  }
+
+  .container {
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+/* 2. Laptop / Tablet Landscape (768px sampai 1366px) */
+@media (min-width: 768px) and (max-width: 1366px) {
+  :root {
+    --container-padding: 24px;
+    --base-font-size: 16px;
+  }
+
+  .container {
+    max-width: 1080px;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
+}
+
+/* 3. PC / Monitor Besar (1367px ke atas) */
+@media (min-width: 1367px) {
+  :root {
+    --container-padding: 32px;
+    --base-font-size: 17px;
+  }
+
+  .container {
+    max-width: 1240px;
+    padding-left: var(--container-padding);
+    padding-right: var(--container-padding);
+  }
 }
